@@ -1,6 +1,6 @@
 # Hi, I’m Apurwa Sharma 👋
 
-🚀 **Cloud & DevOps Enthusiast | Cloud Automation | Agentic AI**
+🚀 **Cloud & DevOps Enthusiast | Cloud Automation**
 
 I’m a Computer Science student at **VIT Bhopal**, specializing in **Cloud Computing and Automation**. I’m passionate about cloud infrastructure, DevOps, automation, containerization, and exploring how **AI can be applied to DevOps and cloud operations**.
 
@@ -9,7 +9,7 @@ I’m a Computer Science student at **VIT Bhopal**, specializing in **Cloud Comp
 ## 🔍 About Me
 
 * 🎓 B.Tech in Computer Science & Engineering — **Cloud Computing & Automation**, VIT Bhopal
-* 📊 **CGPA: 8.3/10**
+* 📊 **CGPA: 8.31/10**
 * ☁️ Interested in **Cloud Computing, DevOps, and Cloud Automation**
 * 🐧 Building hands-on experience with **Linux and cloud environments**
 * 🐳 Working with **Docker and containerization**
@@ -31,6 +31,7 @@ I’m a Computer Science student at **VIT Bhopal**, specializing in **Cloud Comp
 ### Cloud 
 
 * AWS
+* GCP
 
 ### DevOps & Automation
 
