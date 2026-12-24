@@ -10,7 +10,7 @@ I’m a Computer Science student at **VIT Bhopal**, specializing in **Cloud Comp
 
 * 🎓 B.Tech in Computer Science & Engineering — **Cloud Computing & Automation**, VIT Bhopal
 * 📊 **CGPA: 8.31/10**
-* ☁️ Interested in **Cloud Computing, DevOps, and Cloud Automation**
+* ☁️ Interested in **Cloud Computing, DevOps, and Automation**
 * 🐧 Comfortable working with **Linux and cloud environments**
 * 🐳 Containerizing applications with **Docker**
 * ⚙️ Provisioning AWS infrastructure with **Terraform**
